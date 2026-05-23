@@ -1,5 +1,6 @@
 ## Network File System
-
+## Author
+**Mayank Garg** - [@MannyMX](https://github.com/MannyMX)
 ### Introduction
 
 The Network File System (NFS) project entails the creation of a distributed file system, emphasizing seamless communication between Clients, Naming Servers (NM), and Storage Servers (SS). Through phased initialization, the project establishes a foundation for efficient file operations, such as reading, writing, and deleting, orchestrated by the Naming Server. Advanced features include concurrent client access, error handling, and redundancy/replication strategies, providing a hands-on experience in building resilient networked file systems.
