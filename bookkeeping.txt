@@ -1,0 +1,10 @@
+19:33:44,42401,port received from ss,receive successful
+19:33:44,/home/bipasha/Desktop/2-1/osn_git/PRO/adding,cwd of ss,SUCCESSFUL
+19:33:44,3,files sent by ss,RECEIVED SUCCESSLLY
+19:33:51,2345,initialization of CLIENT,CONNECTION SUCCESSFUL
+19:57:28,2345,command received,read nm.c /
+19:57:44,2345,command received,read ok /
+19:58:8,2345,command received,write ok /
+19:58:23,2345,command received,read ok /
+19:58:31,2345,command received,
+19:58:31,2345,command received,
