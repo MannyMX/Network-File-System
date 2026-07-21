@@ -1,2 +1,2 @@
-/nm.c,42401,51099,/home/bipasha/Desktop/2-1/osn_git/PRO/adding
-/ok,42401,51099,/home/bipasha/Desktop/2-1/osn_git/PRO/adding
+/nm.c,42401,51099,/home/mayank/Desktop/2-1/osn_git/PRO/adding
+/ok,42401,51099,/home/mayank/Desktop/2-1/osn_git/PRO/adding
